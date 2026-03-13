@@ -1,0 +1,27 @@
+name: ShardInfo
+version: '${project.version}'
+main: dev.shardinfo.ShardInfo
+api-version: '1.20'
+description: Check and remove player shards. Companion for ShardSystem.
+authors: [ShardSystem]
+
+softdepend:
+  - ShardSystem
+
+permissions:
+  shards.info:
+    description: Check another player's shard balance
+    default: op
+  shards.remove:
+    description: Remove shards from a player
+    default: op
+
+commands:
+  shards:
+    description: Check a player's shard balance
+    usage: /shards <player>
+    permission: shards.info
+  shards-remove:
+    description: Remove shards from a player
+    usage: /shards-remove <player> <amount>
+    permission: shards.remove

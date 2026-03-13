@@ -1,0 +1,4 @@
+# ShardInfo Configuration
+# Discord Webhook URL for logging /shards and /shards-remove actions
+# Create one at: Discord Server Settings -> Integrations -> Webhooks
+discord-webhook-url: "YOUR_WEBHOOK_URL_HERE"
